@@ -1,0 +1,19 @@
+.task-vehicle{
+    background: rgb(212, 178, 235);
+    padding: 30px 50px;
+    width: 60%;
+    margin: 50px auto; /* gchjchjchjhchj */ 
+}
+
+.task-vehicle sup{
+    color: blue;
+}
+
+.task-vehicle .text{
+    font-size: 12px ;
+}
+.task-vehicle h2 {
+ text-transform: uppercase;
+ text-align: center;
+ font-style: italic;
+}
